@@ -1,11 +1,13 @@
 import React, { useEffect, useState } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
-import { Briefcase, GraduationCap, Calendar } from 'lucide-react';
+import { Button } from '../components/ui/button';
+import { Briefcase, GraduationCap, Calendar, Download } from 'lucide-react';
 import portfolioData from '../data/portfolio.json';
 
 const Resume = () => {
   const [isVisible, setIsVisible] = useState(false);
   const { experience, education } = portfolioData.resume;
+  const { resumeDownloadUrl } = portfolioData;
 
   useEffect(() => {
     setIsVisible(true);

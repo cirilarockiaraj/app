@@ -72,7 +72,7 @@ const Header = () => {
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="md:hidden mt-4 pb-4 space-y-3 animate-in fade-in slide-in-from-top-5 duration-300">
+          <div className="md:hidden mt-4 pb-4 space-y-3 animate-in fade-in slide-in-from-top-5 duration-300 bg-slate-900/95 backdrop-blur-sm rounded-lg p-4">
             {navLinks.map((link) => (
               <Link
                 key={link.path}

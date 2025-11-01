@@ -55,16 +55,16 @@ const Home = () => {
                   <ArrowRight className="ml-2" size={20} />
                 </Button>
               </Link>
-              <Link to="/resume">
+              <a href={resumeDownloadUrl} download="Ciril_Arockiaraj_Resume.pdf">
                 <Button
                   size="lg"
                   variant="outline"
                   className="border-2 border-slate-600 text-white hover:bg-slate-800 px-8 py-6 rounded-full transition-all duration-300 hover:scale-105"
                 >
                   <Download className="mr-2" size={20} />
-                  View Resume
+                  Download Resume
                 </Button>
-              </Link>
+              </a>
             </div>
 
             {/* Social Links */}

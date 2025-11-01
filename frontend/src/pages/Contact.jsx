@@ -132,7 +132,7 @@ const Contact = () => {
                 <CardContent>
                   <form ref={form} onSubmit={handleSubmit} className="space-y-6">
                     <div>
-                      <label htmlFor="user_name" className="block text-sm font-medium mb-2">
+                      <label htmlFor="user_name" className="block text-sm font-medium mb-2 text-gray-300">
                         Your Name
                       </label>
                       <Input
@@ -146,7 +146,7 @@ const Contact = () => {
                     </div>
 
                     <div>
-                      <label htmlFor="user_email" className="block text-sm font-medium mb-2">
+                      <label htmlFor="user_email" className="block text-sm font-medium mb-2 text-gray-300">
                         Your Email
                       </label>
                       <Input
@@ -160,7 +160,7 @@ const Contact = () => {
                     </div>
 
                     <div>
-                      <label htmlFor="subject" className="block text-sm font-medium mb-2">
+                      <label htmlFor="subject" className="block text-sm font-medium mb-2 text-gray-300">
                         Subject
                       </label>
                       <Input
@@ -174,7 +174,7 @@ const Contact = () => {
                     </div>
 
                     <div>
-                      <label htmlFor="message" className="block text-sm font-medium mb-2">
+                      <label htmlFor="message" className="block text-sm font-medium mb-2 text-gray-300">
                         Message
                       </label>
                       <Textarea

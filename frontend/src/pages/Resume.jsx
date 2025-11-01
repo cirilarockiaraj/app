@@ -26,9 +26,20 @@ const Resume = () => {
             My <span className="text-blue-400">Resume</span>
           </h1>
           <div className="w-20 h-1 bg-blue-400 mx-auto mb-6"></div>
-          <p className="text-gray-400 max-w-2xl mx-auto">
+          <p className="text-gray-400 max-w-2xl mx-auto mb-8">
             My professional journey, education, and work experience
           </p>
+          
+          {/* Download Button */}
+          <a href={resumeDownloadUrl} download="Ciril_Arockiaraj_Resume.pdf">
+            <Button
+              size="lg"
+              className="bg-blue-500 hover:bg-blue-600 text-white px-8 py-6 rounded-full transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-blue-500/50"
+            >
+              <Download className="mr-2" size={20} />
+              Download Resume PDF
+            </Button>
+          </a>
         </div>
 
         <div className="max-w-4xl mx-auto">

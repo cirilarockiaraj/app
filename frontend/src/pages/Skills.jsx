@@ -68,13 +68,12 @@ const Skills = () => {
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <Progress
-                      value={progressValues[skill.name] || 0}
-                      className="h-3 mb-4"
-                      style={{
-                        background: 'rgba(148, 163, 184, 0.2)',
-                      }}
-                    />
+                    <div className="relative h-3 w-full overflow-hidden rounded-full bg-slate-800 mb-4">
+                      <div
+                        className="h-full bg-gradient-to-r from-blue-500 to-cyan-500 transition-all duration-1000 ease-out"
+                        style={{ width: `${progressValues[skill.name] || 0}%` }}
+                      />
+                    </div>
                     <p className="text-gray-400 text-sm">{skill.description}</p>
                   </CardContent>
                 </Card>

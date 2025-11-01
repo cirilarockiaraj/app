@@ -7,6 +7,7 @@ import portfolioData from '../data/portfolio.json';
 const Home = () => {
   const [isVisible, setIsVisible] = useState(false);
   const { name, role, comments, socialLinks } = portfolioData.home;
+  const { resumeDownloadUrl } = portfolioData;
 
   useEffect(() => {
     setIsVisible(true);
